@@ -4,21 +4,7 @@ category: full-width image-captions
 
 <section class="hero">
   <div>
-    <p>Secure, reliable digital archiving...</p>
-    <p>you can afford.</p>
-    <svg viewBox="0 0 154 151" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
-      <g transform="matrix(1,0,0,1,-215.102,-75.1492)">
-          <path d="M304.812,78.899C213.857,78.899 177.563,195.776 283.919,222.044C408.129,230.435 373.319,79.451 283.919,78.899"/>
-          <path d="M261.947,174.155C261.947,174.155 289.422,204.409 311.423,174.249"/>
-          <g transform="matrix(-0.284807,2.08475,-2.08475,-0.284807,593.99,-382.362)">
-              <ellipse cx="263.493" cy="120.977" rx="3.478" ry="2.843"/>
-          </g>
-          <g transform="matrix(-0.284807,2.08475,-2.08475,-0.284807,632.323,-379.478)">
-              <ellipse cx="263.493" cy="120.977" rx="3.478" ry="2.843"/>
-          </g>
-      </g>
-    </svg>
-
+    <p>Document Masters</p>
   </div>
 </section>
 
