@@ -4,7 +4,7 @@ category: full-width image-captions
 
 <section class="hero">
   <div>
-    <p>Document Masters</p>
+    <p>Document Mastery</p>
   </div>
 </section>
 
