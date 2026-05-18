@@ -87,7 +87,7 @@ category: full-width image-captions
     </div>
     <div class=card>
       <h3>3</h3>
-      <p>PDF files (original scans) are stored on secure, redundant servers, always accessible through the system.</p>
+      <p>PDF files (original scans) are stored on secure, redundant servers, always accessible through the system. Our US-based team is available during business hours to immediately handle any special requests, and we offer additional levels of 24/7 support.</p>
     </div>
     <div class=card>
       <h3>4</h3>
