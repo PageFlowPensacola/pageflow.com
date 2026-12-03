@@ -1,5 +1,6 @@
 ---
-category: full-width image-captions
+layout: default
+title: Privacy Policy
 ---
 
 <section class="paragraph" markdown=1>
